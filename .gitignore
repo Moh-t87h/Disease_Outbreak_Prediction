@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data folders (DO NOT UPLOAD)
+data/
+processed_data/
+simulation_data/
+results/
+
+# Large numpy files
+*.npy
+*.npz
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+models/
+*.keras
+*.h5
