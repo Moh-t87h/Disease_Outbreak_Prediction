@@ -122,6 +122,16 @@ disease-outbreak-prediction/
 
 
 ```
+# Trained Models
+
+This directory contains trained deep learning models (LSTM, BiLSTM, GRU, Attention-LSTM)
+generated during the training phase.
+
+Due to size and reproducibility considerations, trained model files are not included
+in this repository.
+
+All models can be reproduced by running:
+3_train_models.py
 
 ## 🎮 Usage
 
