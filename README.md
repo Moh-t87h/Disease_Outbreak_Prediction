@@ -388,5 +388,12 @@ For course projects:
 Questions? Issues? Discuss with your course instructor or TA!
 
 ---
+## Project Pipeline
 
-**Good luck with your final project! 🚀**
+The following diagram illustrates the complete data science workflow used in this project,
+from agent-based simulation to deep learning prediction and visualization.
+
+![Disease Outbreak Prediction Pipeline](assets/pipeline.png)
+
+
+
